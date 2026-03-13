@@ -1,0 +1,21 @@
+# Binary
+jutsu.exe
+jutsu
+
+# Logs
+logs/
+**/logs/
+
+# Environment secrets
+*.env
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+collections
